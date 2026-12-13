@@ -18,8 +18,6 @@ Analytical MCA graduate with hands-on internship experience in **SQL, Python, an
 
 ### 💼 Experience
 
-- **Data Analyst Intern** — *Incubation Centre, RTMNU Campus* `(07/2026 – Present)`  
-  Analyze startup cohort datasets using SQL and Python, standardize cross-batch records, and build Power BI dashboards to track milestone performance and resource utilization.
 - **Data Analyst Intern** — *Motovators Technologies Pvt. Ltd.* `(12/2025 – 06/2026)`  
   Cleaned and preprocessed business datasets with Python (Pandas) and SQL, analyzed sales/operational metrics using SQL and advanced Excel, and designed dynamic Power BI dashboards.
 
