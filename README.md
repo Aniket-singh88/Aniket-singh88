@@ -25,6 +25,7 @@ Analytical MCA graduate with hands-on internship experience in **SQL, Python, an
 
 ### 📊 Featured Work
 
+- **[Netflix Content Strategy & Catalog Analysis (PostgreSQL)](https://github.com/Aniket-singh88/netflix-content-strategy-sql-analysis)** — End-to-end SQL ETL & EDA on 8,807 titles; repaired shifted schema values, normalized multi-valued fields into 1NF views (`UNNEST`), and analyzed catalog growth, release lag medians (`PERCENTILE_CONT`), and content themes via regex.
 - **[Library Management System (PostgreSQL)](https://github.com/Aniket-singh88/Library_Management_System)** — End-to-end relational database design (DDL/DML), normalization, and analytical querying in PostgreSQL.
 - **E-Commerce Sales & Customer Insights (SQL, Power BI)** — PostgreSQL star-schema model with CTEs, window functions, and Power BI dashboard with dynamic DAX measures (YoY growth, MoM variance).
 - **IPL Historical Match Analytics (PostgreSQL, SQL)** — Multi-season ball-by-ball analytics pipeline using CTEs, window functions, B-tree indexes, and materialized views.
